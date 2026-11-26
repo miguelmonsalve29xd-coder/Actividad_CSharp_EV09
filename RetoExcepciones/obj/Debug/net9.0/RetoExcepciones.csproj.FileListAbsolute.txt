@@ -1,0 +1,14 @@
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\bin\Debug\net9.0\RetoExcepciones.exe
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\bin\Debug\net9.0\RetoExcepciones.deps.json
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\bin\Debug\net9.0\RetoExcepciones.runtimeconfig.json
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\bin\Debug\net9.0\RetoExcepciones.dll
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\bin\Debug\net9.0\RetoExcepciones.pdb
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\obj\Debug\net9.0\RetoExcepciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\obj\Debug\net9.0\RetoExcepciones.AssemblyInfoInputs.cache
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\obj\Debug\net9.0\RetoExcepciones.AssemblyInfo.cs
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\obj\Debug\net9.0\RetoExcepciones.csproj.CoreCompileInputs.cache
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\obj\Debug\net9.0\RetoExcepciones.dll
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\obj\Debug\net9.0\refint\RetoExcepciones.dll
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\obj\Debug\net9.0\RetoExcepciones.pdb
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\obj\Debug\net9.0\RetoExcepciones.genruntimeconfig.cache
+C:\Users\melquis\documents\Actividad_CSharp_EV09\RetoExcepciones\obj\Debug\net9.0\ref\RetoExcepciones.dll
